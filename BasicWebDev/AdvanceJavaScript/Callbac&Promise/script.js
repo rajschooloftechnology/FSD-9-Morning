@@ -34,6 +34,8 @@ function getData(id, nextData) {
   }, 2000);
 }
 
+
+//callback hell
 getData(10, () => {
   getData(20, () => {
     getData(30, () => {
